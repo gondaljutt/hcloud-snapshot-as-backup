@@ -1,2 +1,2 @@
-requests
-cron-validator
+requests>=2.28,<3
+cron-validator==1.0.8
